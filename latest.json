@@ -1,0 +1,57 @@
+{
+  "version": "1.6",
+  "date": "2026-12-04",
+  "items": [
+    [
+      "note",
+      "Wrapped de fin de año",
+      "Tu año en música, en historias animadas. En el menú, del 1 de diciembre al 1 de enero."
+    ],
+    [
+      "flame",
+      "Racha",
+      "Escucha al menos 30 s de una canción cada día y mira tus días seguidos en el Inicio."
+    ],
+    [
+      "quiz",
+      "Adivina la canción",
+      "Reconócela en 3 segundos para ganar más puntos. Si no, pide más tiempo."
+    ],
+    [
+      "hourglass",
+      "Batalla de canciones",
+      "Tus canciones frente a frente hasta coronar a tu favorita. Por tiempo limitado."
+    ],
+    [
+      "wheel",
+      "¿Qué escucho?",
+      "Una ruleta con tus playlists o tus artistas que decide por ti."
+    ],
+    [
+      "box",
+      "Cajas renovadas",
+      "Versiones Plata, Oro, Platino y Diamante, una Tienda con cualquier canción y probabilidades según sus estadísticas."
+    ],
+    [
+      "download",
+      "Escucha sin conexión",
+      "Guarda canciones desde Blackout para tenerlas sin internet."
+    ],
+    [
+      "create",
+      "Generar playlist",
+      "Una playlist con lo que te gusta en un toque. Y en Biblioteca ya puedes eliminar playlists."
+    ],
+    [
+      "heart",
+      "Más bonita",
+      "Nueva intro, un Inicio rediseñado y una portada nueva para tus canciones que te gustan."
+    ],
+    [
+      "bolt",
+      "Más estable",
+      "La música del Wrapped y del reproductor web se recupera sola si Spotify se desconecta."
+    ]
+  ],
+  "apk": "https://github.com/futticy/blackout-releases/releases/download/v1.6/Blackout.apk"
+}
