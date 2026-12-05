@@ -1,22 +1,12 @@
 {
-  "version": "1.8",
+  "version": "1.9",
   "date": "2026-12-05",
   "items": [
     [
-      "download",
-      "Actualizar desde la app",
-      "Las versiones nuevas se descargan dentro de Blackout con una barra de avance; al terminar tocas «Instalar» y listo."
-    ],
-    [
-      "image",
-      "Gráficos en 4 niveles",
-      "Baja, Media, Alta y Ultra. «Poner ajustes automáticos» revisa la RAM, el procesador y los gráficos de tu teléfono y lo prueba para elegir el ideal."
-    ],
-    [
-      "bolt",
-      "Sin cortes al deslizar",
-      "Ya no desaparecen cosas al subir y bajar rápido."
+      "note",
+      "Wrapped más fluido",
+      "Las historias de tu Wrapped van mucho más suaves en el celular, con las mismas transiciones."
     ]
   ],
-  "apk": "https://github.com/futticy/blackout-releases/releases/download/v1.8/Blackout.apk"
+  "apk": "https://github.com/futticy/blackout-releases/releases/download/v1.9/Blackout.apk"
 }
