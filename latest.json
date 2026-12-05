@@ -1,32 +1,22 @@
 {
-  "version": "1.7",
-  "date": "2026-12-04",
+  "version": "1.8",
+  "date": "2026-12-05",
   "items": [
     [
+      "download",
+      "Actualizar desde la app",
+      "Las versiones nuevas se descargan dentro de Blackout con una barra de avance; al terminar tocas «Instalar» y listo."
+    ],
+    [
       "image",
-      "Gráficos",
-      "Nueva sección en Ajustes: elige la calidad de los efectos o toca «Poner ajustes automáticos» para la ideal de tu teléfono."
+      "Gráficos en 4 niveles",
+      "Baja, Media, Alta y Ultra. «Poner ajustes automáticos» revisa la RAM, el procesador y los gráficos de tu teléfono y lo prueba para elegir el ideal."
     ],
     [
       "bolt",
-      "Más fluida",
-      "La app va más fluida en el celular, y lo que a veces no cargaba ahora se vuelve a intentar solo."
-    ],
-    [
-      "hourglass",
-      "Batalla por artista",
-      "Elige un artista y enfrenta sus canciones hasta coronar a tu favorita."
-    ],
-    [
-      "note",
-      "Minutos en el Wrapped",
-      "Tu Wrapped ahora cuenta los minutos que escuchaste en Blackout durante el año."
-    ],
-    [
-      "download",
-      "Actualizar en un toque",
-      "Las próximas versiones se descargan e instalan desde la misma app."
+      "Sin cortes al deslizar",
+      "Ya no desaparecen cosas al subir y bajar rápido."
     ]
   ],
-  "apk": "https://github.com/futticy/blackout-releases/releases/download/v1.7/Blackout.apk"
+  "apk": "https://github.com/futticy/blackout-releases/releases/download/v1.8/Blackout.apk"
 }
