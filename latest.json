@@ -1,12 +1,22 @@
 {
-  "version": "1.9",
+  "version": "1.10",
   "date": "2026-12-05",
   "items": [
     [
       "note",
-      "Wrapped más fluido",
-      "Las historias de tu Wrapped van mucho más suaves en el celular, con las mismas transiciones."
+      "Wrapped más suave",
+      "Las transiciones entre historias van fluidas en el celular."
+    ],
+    [
+      "image",
+      "Portadas más nítidas",
+      "Las portadas se ven en la mejor calidad para tu pantalla, en el Inicio, en Cajas y en toda la app."
+    ],
+    [
+      "quiz",
+      "Adivina la canción",
+      "Ahora empieza con 1 segundo; si no la reconoces, 3, 7, 15 y al final el fragmento entero."
     ]
   ],
-  "apk": "https://github.com/futticy/blackout-releases/releases/download/v1.9/Blackout.apk"
+  "apk": "https://github.com/futticy/blackout-releases/releases/download/v1.10/Blackout.apk"
 }
