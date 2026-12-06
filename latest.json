@@ -1,22 +1,12 @@
 {
-  "version": "1.10",
+  "version": "1.11",
   "date": "2026-12-05",
   "items": [
     [
-      "note",
-      "Wrapped más suave",
-      "Las transiciones entre historias van fluidas en el celular."
-    ],
-    [
-      "image",
-      "Portadas más nítidas",
-      "Las portadas se ven en la mejor calidad para tu pantalla, en el Inicio, en Cajas y en toda la app."
-    ],
-    [
-      "quiz",
-      "Adivina la canción",
-      "Ahora empieza con 1 segundo; si no la reconoces, 3, 7, 15 y al final el fragmento entero."
+      "edit",
+      "Cambios pequeños",
+      "Al tocar una canción que buscaste suena esa y no otra, la barra de abajo se mueve más suave, el Wrapped ya no muestra un botón de play al empezar y Reproducir en playlists y álbumes responde al instante."
     ]
   ],
-  "apk": "https://github.com/futticy/blackout-releases/releases/download/v1.10/Blackout.apk"
+  "apk": "https://github.com/futticy/blackout-releases/releases/download/v1.11/Blackout.apk"
 }
